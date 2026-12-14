@@ -1,15 +1,26 @@
-# Cuttle UI
+<p align="center">
+  <img src="docs/readme/mark.png" alt="" width="84">
+</p>
 
-Simple, catchy, accessible UI components for every framework.
+<h1 align="center">Cuttle UI</h1>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/showcase-dark.png">
-  <img alt="Cuttle UI components, including buttons, form controls and cards" src="docs/assets/showcase-light.png" width="720">
-</picture>
+<p align="center">Simple, catchy, accessible UI components for every framework.</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/status-in_development-7857df" alt="status in development">
+  <img src="https://img.shields.io/badge/license-MIT-4e74d6" alt="license MIT">
+  <img src="https://img.shields.io/badge/language-TypeScript-4e74d6" alt="language TypeScript">
+</p>
+
+<p align="center"><strong><a href="#develop">Run Cuttle locally</a> &nbsp;·&nbsp; <a href="apps/docs/src/pages/theme-playground.astro">Theme playground source</a></strong></p>
+
+<p align="center">
+  <img src="apps/playground/tests/components.spec.ts-snapshots/forms-dark-linux.png" alt="Cuttle UI form components in dark mode" width="840">
+</p>
 
 > **Not released yet.** Nothing is published to npm, so the install commands in the docs do not work yet. The components have automated accessibility tests, but have not been tested with a screen reader. See [project status](docs/roadmap/STATUS.md) and the [roadmap](docs/roadmap/README.md).
 
-**[Read the documentation](https://ganezhhq.github.io/cuttle-ui/)**, or try the [theme playground](https://ganezhhq.github.io/cuttle-ui/theme-playground/).
+[View the full component showcase](docs/assets/showcase-dark.png).
 
 ## What is here
 

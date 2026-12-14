@@ -1,4 +1,10 @@
-# Cuttle UI — Phase Plan
+<p align="center">
+  <img src="../readme/mark.png" alt="" width="52">
+</p>
+
+<h1 align="center">Cuttle UI — Phase Plan</h1>
+
+<p align="center"><a href="../../README.md">Cuttle UI</a></p>
 
 > Simple, catchy, accessible UI components for every framework.
 

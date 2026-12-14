@@ -1,4 +1,10 @@
-# Playground tests
+<p align="center">
+  <img src="../../../docs/readme/mark.png" alt="" width="52">
+</p>
+
+<h1 align="center">Playground tests</h1>
+
+<p align="center"><a href="../../../README.md">Cuttle UI</a></p>
 
 Run `pnpm --filter @cuttle-ui/playground test:e2e` after `pnpm exec playwright install chromium`.
 

@@ -1,4 +1,10 @@
-# Fresh project check
+<p align="center">
+  <img src="../../docs/readme/mark.png" alt="" width="52">
+</p>
+
+<h1 align="center">Fresh project check</h1>
+
+<p align="center"><a href="../../README.md">Cuttle UI</a></p>
 
 Tries Cuttle the way a user would. It packs the packages as npm would publish them, installs them into new apps outside the repository, builds the apps and tests them in a browser.
 
